@@ -2,18 +2,18 @@
 
 ## Project setup
 ```
-yarn install
+pnpm install --frozen-lockfile
 ```
 
 ### Compiles and hot-reloads for development
 ```
-yarn serve
+pnpm serve
 ```
 
 ### Compiles and minifies for production
 ```
-yarn build
+pnpm build
 ```
 
 ### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+See `webpack.config.js` for the development server and production build settings.
