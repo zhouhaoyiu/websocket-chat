@@ -16,8 +16,8 @@
 </template>
 
 <script>
-import { reactive, toRefs } from '@vue/reactivity'
-import { onMounted } from '@vue/runtime-core'
+import { reactive, toRefs } from 'vue'
+import { onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useWebSocket } from '../hooks'
 export default {
